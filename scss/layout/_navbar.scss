@@ -1,0 +1,13 @@
+.navbar {
+  &__links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+  }
+
+  a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+  }
+}

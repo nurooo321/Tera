@@ -1,0 +1,114 @@
+.footer {
+    background: #0d1b3d;
+    color: #fff;
+    padding: 80px 0 30px;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    margin-top: -40px;
+    position: relative;
+    z-index: 2;
+  
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+  
+    /* ÜST KISIM */
+    &__top {
+      display: flex;
+      justify-content: space-between;
+      gap: 60px;
+      margin-bottom: 50px;
+    }
+  
+    /* SOL TARAF */
+    &__brand {
+      max-width: 320px;
+    }
+  
+    &__logo {
+      margin-bottom: 25px;
+    }
+  
+    &__contact {
+      list-style: none;
+      padding: 0;
+  
+      li {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 14px;
+        color: #cbd5e1;
+        margin-bottom: 12px;
+  
+        img {
+          width: 16px;
+          margin-top: 3px;
+        }
+      }
+    }
+  
+    /* MENÜLER */
+    &__menus {
+      display: flex;
+      gap: 50px;
+    }
+  
+    &__col {
+      h4 {
+        font-size: 16px;
+        margin-bottom: 15px;
+        font-weight: 600;
+      }
+  
+      ul {
+        list-style: none;
+        padding: 0;
+  
+        li {
+          font-size: 14px;
+          color: #cbd5e1;
+          margin-bottom: 8px;
+          cursor: pointer;
+          transition: 0.3s;
+          opacity: 0.8;
+  
+          &:hover {
+            color: #fff;
+          }
+        }
+      }
+    }
+  
+    /* ALT ÇİZGİ */
+    &__bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 20px;
+  
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  
+      p {
+        font-size: 13px;
+        color: #cbd5e1;
+      }
+    }
+  
+    &__links {
+      display: flex;
+      gap: 20px;
+  
+      a {
+        font-size: 13px;
+        color: #cbd5e1;
+        text-decoration: none;
+        transition: 0.3s;
+  
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+  }

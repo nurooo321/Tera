@@ -1,0 +1,36 @@
+// COMPONENTS
+@use "components/button";
+@use "components/card";
+
+// PAGES
+@use "pages/home";
+@use "pages/about";
+@use "./pages/certificates";
+@use "pages/investor";
+@use "pages/regulations";
+@use "pages/contact";
+
+// LAYOUT
+@use "layout/header";
+@use "layout/navbar";
+@use "layout/footer";
+@use "layout/mobile";
+@use "layout/fonts";
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Poppins", sans-serif;
+    background: #f5f7fa;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }

@@ -1,0 +1,321 @@
+.page-hero {
+    background: #0d1b3d;
+    color: #fff;
+    padding: 60px 0;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+  
+    h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+  
+    p {
+      max-width: 720px;
+      opacity: 0.8;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+  
+    .breadcrumb {
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  }
+  
+  .investor {
+    padding: 48px 0 90px;
+    background: #fff;
+  
+    &__inner {
+      display: flex;
+      align-items: flex-start;
+      gap: 64px;
+    }
+  
+    &__sidebar {
+      width: 220px;
+      flex-shrink: 0;
+  
+      ul {
+        list-style: none;
+        margin: 0;
+        padding-left: 34px;
+        position: relative;
+      }
+      ul::before{
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 2px;
+        height: 100%;
+        background: #e5e7eb;
+      }
+  
+      li {
+        position: relative;
+        font-size: 16px;
+        line-height: 1.4;
+        color: #1a2343;
+        margin-bottom: 24px;
+        cursor: pointer;
+      }
+  
+      li.active {
+        font-weight: 700;
+      }
+  
+      li.active::before {
+        content: "";
+        position: absolute;
+        left: -34px;
+        top: 0;
+        width: 3px;
+        height: 24px;
+        border-radius: 3px;
+        background: #16244f;
+      }
+    }
+  
+    &__content {
+      flex: 1;
+  
+      h2 {
+        font-size: 28px;
+        line-height: 1.2;
+        font-weight: 700;
+        color: #16244f;
+        margin: 0 0 24px;
+      }
+    }
+  
+    .card {
+      border-radius: 18px;
+      background: #eaf2ff;
+      padding: 28px 26px;
+      flex-direction: row;
+      display: flex;
+      min-height: 100px;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 76px;
+  
+      &__left {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        flex: 1;
+  
+        img {
+          width: 48px;
+          height: 48px;
+          display: block;
+          object-fit: contain;
+          flex-shrink: 0;
+        }
+  
+        span {
+          font-size: 17px;
+          line-height: 1.4;
+          font-weight: 700;
+          color: #16244f;
+        }
+  
+        small {
+          display: block;
+          font-size: 15px;
+          line-height: 1.4;
+          color: #20315f;
+          margin-bottom: 6px;
+        }
+  
+        h3 {
+          font-size: 18px;
+          line-height: 1.35;
+          font-weight: 700;
+          color: #16244f;
+          margin: 0 0 10px;
+        }
+  
+        p {
+          font-size: 15px;
+          line-height: 1.6;
+          color: #222;
+          margin: 0;
+          max-width: 720px;
+        }
+      }
+  
+      &--detail {
+        min-height: 206px;
+        align-items: flex-start;
+        padding: 32px 26px;
+  
+        .card__left {
+          align-items: flex-start;
+  
+          > div {
+            padding-top: 2px;
+          }
+        }
+  
+        .btn {
+          margin-top: 14px;
+        }
+      }
+    }
+  
+    .btn {
+      min-width: 146px;
+      height: 44px;
+      padding: 0 28px;
+      border-radius: 999px;
+      background: #16244f;
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+  }
+
+  .investor-kap {
+    padding: 80px 0;
+   
+  
+    &__item {
+      width: 100%;
+      min-height: 112px;
+      padding: 28px 38px;
+      background: #fff;
+  
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #dbe3f0;
+      border-radius: 16px;
+      background: #ECF3FC;
+      span {
+        display: block;
+        font-size: 16px;
+        color: #121f44;
+        margin-bottom: 8px;
+      }
+  
+      p {
+        font-size: 20px;
+        font-weight: 700;
+        color: #121f44;
+        margin: 0;
+      }
+    }
+  
+    &__left {
+      width: 420px;
+      flex-shrink: 0;
+  
+      h2 {
+        font-size: 58px;
+        line-height: 1.25;
+        font-weight: 500;
+        color: #121f44;
+        margin-bottom: 24px;
+      }
+  
+      p {
+        font-size: 17px;
+        line-height: 1.55;
+        color: #111;
+        margin: 0;
+  
+        span {
+          font-weight: 700;
+          color: #111;
+        }
+      }
+    }
+  }
+
+
+    .reports {
+      margin-top: 60px;
+    
+      h2 {
+        font-size: 28px;
+        font-weight: 700;
+        color: #16244f;
+        margin-bottom: 24px;
+      }
+  
+    &__year {
+      margin-bottom: 16px;
+   
+  
+      &-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+  
+        padding: 18px 0;
+        border-bottom: 1px solid #dbe3f0;
+  
+        span {
+          font-size: 18px;
+          font-weight: 600;
+          color: #16244f;
+        }
+  
+        img {
+          width: 16px;
+        }
+      }
+    }
+  
+    &__list {
+      margin-top: 20px;
+     
+    }
+  
+    &__card {
+      background: #eaf2ff;
+      border-radius: 16px;
+      
+  
+      padding: 20px 24px;
+      margin-bottom: 16px;
+  
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  
+    &__left {
+      display: flex;
+      align-items: center;
+      
+      gap: 16px;
+  
+      img {
+        width: 40px;
+      }
+  
+      small {
+        display: block;
+        font-size: 13px;
+        color: #6b7280;
+        margin-bottom: 4px;
+      }
+  
+      p {
+        font-size: 16px;
+        font-weight: 600;
+        color: #16244f;
+      }
+    }
+  }
